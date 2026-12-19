@@ -1,11 +1,13 @@
-/*
-  Светлая тема.
-  Срабатывает при принудительном выборе «День».
-*/
-
 :root.theme-light {
   --bg-color: #fff1f7;
   --text-color: #353430;
+  --header-text-color: #353430;
+  --menu-button-color: #353430;
+  --border-hover: #35343066;
+  --decorated-color: #353430;
+  --section-title-color: #353430;
+  --card-title-text: #353430;
+  --card-subtitle-text: #353430;
   --accent-color: #ff8dcb;
   --title-color: #ffc2e6;
 
@@ -15,20 +17,29 @@
 :root.theme-light .header__decorative-text {
   display: none;
 }
-/*
-  Автоматическая тема.
-  При светлой системной теме используются
-  светлые значения.
-*/
 
 @media (prefers-color-scheme: light) {
   :root.theme-auto .header__decorative-text {
     --bg-color: #fff1f7;
     --text-color: #353430;
+    --header-text-color: #353430;
+    --menu-button-color: #353430;
+    --border-hover: #35343066;
+    --decorated-color: #353430;
+    --section-title-color: #353430;
+    --card-title-text: #353430;
+    --card-subtitle-text: #353430;
     --accent-color: #ff8dcb;
     --title-color: #ffc2e6;
-    
 
     --bg-image: url("../images/cover-image-light.png");
   }
+}
+
+.theme-light .header__decorative-text::before {
+  display: none;
+}
+
+.theme-light .header__decorative-text::after {
+  display: none;
 }
