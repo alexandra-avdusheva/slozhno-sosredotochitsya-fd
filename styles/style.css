@@ -2,7 +2,7 @@
   font-family: var(--main-font);
   font-weight: bold;
   font-size: var(--main-font-size);
-  line-height: 1.3;
+  line-height: var(--main-line-height);
   background-color: var(--bg-color);
   background-attachment: fixed;
   background-image: var(--bg-image);
@@ -13,7 +13,7 @@
   position: relative;
   height: 100vh;
   min-height: 668px;
-  font: inherit;
+  font: var(--main-font);
   display: grid;
   grid-template-rows: 1fr min-content 1fr;
   grid-template-columns: 1fr;
@@ -25,8 +25,9 @@
   background-color: var(--accent-color);
   color: var(--header-text-color);
   font-weight: bold;
-  font-size: inherit;
-  font: inherit;
+  font-size: var(--main-font-size);
+  font: var(--main-font);
+  line-height: var(--main-line-height);
   margin: var(--decoration-gap);
 }
 
@@ -144,11 +145,14 @@
 .content-section {
   display: grid;
   grid-template-columns: 1fr;
+  margin-top: 40px;
 }
 
 .content-section__title {
+  font-family: var(--main-font);
   font-size: var(--main-font-size);
-  line-height: 1.3;
+  font-weight: var(--font-weight-bold);
+  line-height: var(--main-line-height);
   width: 100%;
   color: var(--section-title-color);
 }
@@ -165,6 +169,11 @@
   margin-top: 50px;
 }
 
+.advice-title {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
 .card {
   display: flex;
   flex-direction: column;
@@ -175,6 +184,11 @@
 .card__title {
   color: var(--card-title-text);
   background-color: var(--accent-color);
+  font-family: var(--main-font);
+  font-size: var(--main-font-size);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--main-line-height);
+  letter-spacing: 0%;
 }
 
 .card__subtitle {
@@ -190,7 +204,11 @@
 
 .card__text {
   color: var(--text-color);
-  font-weight: normal;
+  font-family: var(--main-font);
+  font-size: var(--main-font-size);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--main-line-height);
+  letter-spacing: 0%;
 }
 
 a {
@@ -212,10 +230,13 @@ a:focus-visible {
 }
 
 .gallery {
+  margin-top: 50px;
+}
+
+.gallery__list {
   display: grid;
   grid-template-columns: 1fr;
   gap: 0px;
-  margin-top: 50px;
 }
 
 .gallery__title {
@@ -420,11 +441,14 @@ a:focus-visible {
     grid-template-columns: 1fr 1fr 1fr;
     gap: 20px;
     grid-area: ".content-section__content_2";
-    margin-top: 77px;
   }
 
   .section_3 {
     gap: 10px;
+  }
+
+  .gallery__item {
+    margin: 0;
   }
 
   .footer {
