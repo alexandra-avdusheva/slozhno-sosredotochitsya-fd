@@ -13,7 +13,7 @@
   position: relative;
   height: 100vh;
   min-height: 668px;
-  font: var(--main-font);
+  font-family: var(--main-font);
   display: grid;
   grid-template-rows: 1fr min-content 1fr;
   grid-template-columns: 1fr;
@@ -26,7 +26,6 @@
   color: var(--header-text-color);
   font-weight: bold;
   font-size: var(--main-font-size);
-  font: var(--main-font);
   line-height: var(--main-line-height);
   margin: var(--decoration-gap);
 }
@@ -213,7 +212,7 @@
 .gallery__list {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0px;
+  gap: 10px;
 }
 
 .gallery__title {
@@ -227,7 +226,7 @@
 }
 
 .gallery__item {
-  margin: 0 0 10px 0;
+  margin: 0;
   padding: 0;
   list-style-type: none;
 }

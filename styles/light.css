@@ -12,9 +12,6 @@
   --title-color: #ffc2e6;
 
   --bg-image: url("../images/cover-image-light.png");
-
-  --min-height: 1024px;
-  --desktop-min-height: 768px;
 }
 
 :root.theme-light .header__decorative-text {
@@ -36,9 +33,6 @@
     --title-color: #ffc2e6;
 
     --bg-image: url("../images/cover-image-light.png");
-
-    --min-height: 1024px;
-    --desktop-min-height: 768px;
   }
 }
 

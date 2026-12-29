@@ -12,23 +12,16 @@
   --title-color: #db00ff;
 
   --bg-image: url("../images/cover-image-dark.png");
-
-  --min-height: 1024px;
-  --desktop-min-height: 768px;
 }
 
-.header__decorative-text::before {
+:root.theme-dark .header__decorative-text::before,
+:root.theme-dark .header__decorative-text::after {
   display: inline-block;
 }
 
-.header__decorative-text::after {
-  display: inline-block;
-}
-
-.theme-dark .header__decorative-text::before {
-  display: inline-block;
-}
-
-.theme-dark .header__decorative-text::after {
-  display: inline-block;
+@media (prefers-color-scheme: dark) {
+  :root.theme-auto .header__decorative-text::before,
+  :root.theme-auto .header__decorative-text::after {
+    display: inline-block;
+  }
 }
