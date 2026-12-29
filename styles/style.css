@@ -341,7 +341,7 @@
   }
 
   .footer {
-    --min-height: 1024px;
+    min-height: var(--min-height);
   }
 }
 
