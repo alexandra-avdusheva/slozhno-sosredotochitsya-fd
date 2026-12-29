@@ -247,6 +247,7 @@
   height: 100%;
   display: flex;
   align-items: center;
+  justify-self: center;
 }
 
 @media (width >= 768px) {
@@ -341,10 +342,6 @@
   .footer {
     min-height: var(--min-height);
   }
-
-  .footer_title {
-    justify-self: center;
-  }
 }
 
 @media (width >= 1024px) {
@@ -406,9 +403,5 @@
 
   .footer {
     min-height: var(--desktop-min-height);
-  }
-
-  .footer_title {
-    justify-self: center;
   }
 }
