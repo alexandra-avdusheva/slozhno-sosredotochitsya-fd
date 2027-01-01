@@ -277,7 +277,7 @@
     width: 30%;
   }
 
-  .first-child {
+  .content-section:nth-child(odd) {
     display: grid;
     grid-template-columns: 1fr 2fr;
     gap: 20px;
@@ -285,12 +285,6 @@
 
   .section_type_alternate {
     display: grid;
-    gap: 20px;
-  }
-
-  .last-child {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
     gap: 20px;
   }
 
@@ -374,7 +368,7 @@
     grid-auto-flow: column;
   }
 
-  .first-child {
+  .content-section:nth-child(odd) {
     gap: 12px;
   }
 
@@ -391,10 +385,6 @@
 
   .content-section__content_alternate .card {
     padding-top: 0;
-  }
-
-  .last-child {
-    gap: 10px;
   }
 
   .gallery__item {

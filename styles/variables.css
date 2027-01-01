@@ -25,3 +25,10 @@
   --min-height: 1024px;
   --desktop-min-height: 768px;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root.theme-auto .header__decorative-text::before,
+  :root.theme-auto .header__decorative-text::after {
+    display: inline-block;
+  }
+}
